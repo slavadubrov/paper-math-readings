@@ -1,5 +1,13 @@
 # paper-math-readings
 
+![Read the math behind a paper. Paper, notation, worked example.](docs/workflow.svg)
+
+Start with the [paper list](papers.md), then follow a reading below.
+
+```sh
+head -20 papers.md
+```
+
 Readings of 15 equations from AI and ML papers, written with the agent skills in
 [paper-math-skills](https://github.com/slavadubrov/paper-math-skills). Each
 reading explains one paper's equations for an engineer who reads code but not
