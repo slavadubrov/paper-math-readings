@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="538" viewBox="0 0 840 538" role="img" preserveAspectRatio="xMidYMid meet" data-visual-system="byte-diagram-v2" data-theme="dark" aria-labelledby="paper-math-readings-one-reading-title paper-math-readings-one-reading-desc" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+<title id="paper-math-readings-one-reading-title">The DPO reading explains each symbol of equation (7) and checks the loss on three pairs</title><desc id="paper-math-readings-one-reading-desc">The DPO loss is minus the log of the logistic function of a difference: how much training raised the preferred answer minus how much it raised the rejected answer, both scaled by beta. In the NumPy check a pair that learned the right way has a loss of 0.29, an untrained pair 0.69 and a pair that learned the wrong way 1.39. The check also shows that the last gradient formula of Appendix A.4 swaps the two answers: it gives a weight of 0.375 where the loss gives 0.125.</desc>
+<style data-visual-system="byte-diagram-v2">* { animation: none !important; }</style>
+<defs><marker id="paper-math-readings-one-reading-arrow-flow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#EDF5F0"/></marker><marker id="paper-math-readings-one-reading-arrow-fail" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#FF6FB6"/></marker></defs>
+<rect width="840" height="538" rx="14" fill="#0C1210"/>
+<text x="32" y="48" font-family="Space Grotesk, IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="20" font-weight="700" fill="#EDF5F0">One reading: the DPO loss, symbol by symbol, then checked with numbers</text><text x="32" y="72" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="400" fill="#A8B8AF">readings/dpo.md, equation (7) of arXiv 2305.18290v3</text>
+<text x="168" y="149" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="18" font-weight="500" fill="#EDF5F0" text-anchor="end"><tspan>loss  =  − log σ</tspan></text>
+<path d="M178 116q-9 27 0 54" fill="none" stroke="#EDF5F0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="188" y="149" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="18" font-weight="500" fill="#EDF5F0"><tspan>β log</tspan></text>
+<text x="289" y="135" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="500" fill="#EDF5F0" text-anchor="middle"><tspan>π</tspan><tspan dy="4" font-size="10.88">θ</tspan><tspan dy="-4">(y</tspan><tspan dy="4" font-size="10.88">w</tspan><tspan dy="-4"> | x)</tspan></text>
+<path d="M241 143h96" fill="none" stroke="#EDF5F0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="289" y="161" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="500" fill="#EDF5F0" text-anchor="middle"><tspan>π</tspan><tspan dy="4" font-size="10.88">ref</tspan><tspan dy="-4">(y</tspan><tspan dy="4" font-size="10.88">w</tspan><tspan dy="-4"> | x)</tspan></text>
+<text x="352" y="149" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="18" font-weight="500" fill="#EDF5F0"><tspan>−</tspan></text>
+<text x="376" y="149" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="18" font-weight="500" fill="#EDF5F0"><tspan>β log</tspan></text>
+<text x="477" y="135" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="500" fill="#EDF5F0" text-anchor="middle"><tspan>π</tspan><tspan dy="4" font-size="10.88">θ</tspan><tspan dy="-4">(y</tspan><tspan dy="4" font-size="10.88">l</tspan><tspan dy="-4"> | x)</tspan></text>
+<path d="M429 143h96" fill="none" stroke="#EDF5F0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="477" y="161" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="500" fill="#EDF5F0" text-anchor="middle"><tspan>π</tspan><tspan dy="4" font-size="10.88">ref</tspan><tspan dy="-4">(y</tspan><tspan dy="4" font-size="10.88">l</tspan><tspan dy="-4"> | x)</tspan></text>
+<path d="M536 116q9 27 0 54" fill="none" stroke="#EDF5F0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="566" y="141" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#A8B8AF">one number for each pair of answers;</text>
+<text x="566" y="159" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#A8B8AF">training lowers the mean over all pairs</text>
+<path d="M188 178v6H337v-6M262.5 184v7" fill="none" stroke="#A8B8AF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="262" y="210" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#EDF5F0" text-anchor="middle">how much training raised</text><text x="262" y="228" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#EDF5F0" text-anchor="middle">the preferred answer</text>
+<path d="M376 178v6H525v-6M450.5 184v7" fill="none" stroke="#A8B8AF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="450" y="210" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#EDF5F0" text-anchor="middle">how much it raised</text><text x="450" y="228" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#EDF5F0" text-anchor="middle">the rejected answer</text>
+<path d="M163 158v33" fill="none" stroke="#A8B8AF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32" y="210" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#EDF5F0">σ: the logistic</text><text x="32" y="228" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#EDF5F0">function (§3), not a</text><text x="32" y="246" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#EDF5F0">standard deviation</text>
+<text x="566" y="210" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#EDF5F0">β: how close the model must stay</text><text x="566" y="228" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#EDF5F0">to the reference model; 0.5 below</text>
+<path d="M32 268h776" fill="none" stroke="#2B3B33" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32" y="298" font-family="Space Grotesk, IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600" fill="#EDF5F0">Three pairs, run in NumPy</text>
+<text x="252" y="298" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#A8B8AF">preferred</text>
+<text x="370" y="298" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#A8B8AF">rejected</text>
+<text x="490" y="298" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#A8B8AF">margin</text>
+<text x="566" y="298" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#A8B8AF">σ</text>
+<text x="640" y="298" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#A8B8AF">loss</text>
+<text x="32" y="326" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="400" fill="#EDF5F0">learned the right way</text>
+<text x="252" y="326" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="400" fill="#EDF5F0">0.1 → 0.3</text>
+<text x="370" y="326" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="400" fill="#EDF5F0">0.3 → 0.1</text>
+<text x="490" y="326" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="400" fill="#EDF5F0">+1.10</text>
+<text x="566" y="326" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="400" fill="#EDF5F0">0.75</text>
+<rect x="640" y="315" width="25.52" height="14" rx="2" fill="#71D6A8" stroke="#71D6A8" stroke-width="1.5"/>
+<text x="675.52" y="326" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" fill="#EDF5F0">0.29</text>
+<text x="32" y="356" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="400" fill="#EDF5F0">not trained yet</text>
+<text x="252" y="356" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="400" fill="#EDF5F0">0.2 → 0.2</text>
+<text x="370" y="356" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="400" fill="#EDF5F0">0.4 → 0.4</text>
+<text x="490" y="356" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="400" fill="#EDF5F0">0</text>
+<text x="566" y="356" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="400" fill="#EDF5F0">0.50</text>
+<rect x="640" y="345" width="60.72" height="14" rx="2" fill="#71D6A8" stroke="#71D6A8" stroke-width="1.5"/>
+<text x="710.72" y="356" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" fill="#EDF5F0">0.69</text>
+<text x="32" y="386" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="400" fill="#EDF5F0">learned the wrong way</text>
+<text x="252" y="386" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="400" fill="#EDF5F0">0.3 → 0.1</text>
+<text x="370" y="386" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="400" fill="#EDF5F0">0.1 → 0.3</text>
+<text x="490" y="386" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="400" fill="#EDF5F0">−1.10</text>
+<text x="566" y="386" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="400" fill="#EDF5F0">0.25</text>
+<rect x="640" y="375" width="122.32" height="14" rx="2" fill="#71D6A8" stroke="#71D6A8" stroke-width="1.5"/>
+<text x="772.3199999999999" y="386" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" fill="#EDF5F0">1.39</text>
+<text x="32" y="414" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#A8B8AF">made-up probabilities of the whole answer: reference → model</text>
+<rect x="32" y="436" width="776" height="78" rx="10" fill="#2B1622" stroke="#FF6FB6" stroke-width="2.5"/>
+<text x="50" y="462" font-family="Space Grotesk, IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600" fill="#FF6FB6">The numbers also found a mistake in the paper</text>
+<text x="50" y="484" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#EDF5F0">The last formula of Appendix A.4 swaps the two answers. It gives the first pair the gradient weight 0.375;</text><text x="50" y="502" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#EDF5F0">the loss itself gives 0.125, as §4 says. The reading tells you to use equation (7) and §4.</text>
+</svg>
